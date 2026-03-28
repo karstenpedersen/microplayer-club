@@ -1,0 +1,5 @@
+mod esp32test
+
+# list recipes
+default:
+    @just --list

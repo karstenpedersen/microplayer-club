@@ -1,0 +1,7 @@
+# list recipes
+default:
+    @just --list
+
+# build and flash
+flash port:
+    @gleam run -m orbital flash esp32 --port {{ port }}

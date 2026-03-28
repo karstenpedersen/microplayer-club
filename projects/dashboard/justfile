@@ -1,0 +1,6 @@
+mod dashboard
+mod esp32
+
+# list recipes
+default:
+    @just --list

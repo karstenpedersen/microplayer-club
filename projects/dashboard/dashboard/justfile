@@ -1,0 +1,17 @@
+# list recipes
+default:
+    @just --list
+
+# run
+run:
+    @gleam run -m lustre/dev start
+
+# squirrel
+generate--squirrel:
+    @gleam run -m squirrel
+
+# clean
+clean:
+    @rm -r build .lustre
+
+#
