@@ -1,0 +1,17 @@
+# Nix build artifacts
+.nix-shell-libs/
+
+# ESP-IDF
+.esp/
+
+# Examples
+atomvm_examples
+
+# AtomVM images
+.atomvm
+
+# avm
+*.avm
+
+# direnv
+.direnv
